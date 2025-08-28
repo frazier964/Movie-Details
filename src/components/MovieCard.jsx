@@ -7,7 +7,7 @@ const MovieCard = ({ movie, onClick }) => {
       onClick={onClick}
     >
       <img
-        src={movie.Poster !== "N/A" ? movie.Poster : "/placeholder.png"}
+        src={movie.Poster !== "N/A" ? movie.Poster : "https://via.placeholder.com/300x450"}
         alt={movie.Title}
         className="w-full h-64 object-cover"
       />
